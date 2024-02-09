@@ -10,9 +10,6 @@ Rebuilding Arithmetic Speedrun is a personal project. By the end, I intend to ha
 2. Requirements Analysis
 3. Design
 4. Development Methodology
-    1. Choice of methodology (e.g., Agile, Waterfall, Scrum)
-    2. Sprint/Phase breakdown
-    3. Key milestones
 5. Technology Stack
     1. Languages and frameworks
     2. Database technologies
