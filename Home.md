@@ -14,9 +14,6 @@ Rebuilding Arithmetic Speedrun is a personal project. By the end, I intend to ha
 6. Version Control
 7. Coding Standards and Practices
 8. Testing
-    1. Testing strategy
-    2. Types of testing conducted (unit, integration, system, user acceptance)
-    3. Summary of key test cases and outcomes
 9. Deployment
     1. Deployment process and tools
     2. Continuous Integration/Continuous Deployment (CI/CD) pipelines
