@@ -9,15 +9,6 @@ Rebuilding Arithmetic Speedrun is a personal project. By the end, I intend to ha
 1. [Project Overview](/Rustic-Citrus/arithmetic-speedrun/wiki/Project-Overview)
 2. Requirements Analysis
 3. Design
-    1. System Architecture
-        1. High-level architecture
-        2. Component diagram
-    2. User Interface Design
-        1. Wireframes/mockups
-        2. User flow diagrams
-    3. Database Design
-        1. ER diagrams
-        2. Schema definitions
 4. Development Methodology
     1. Choice of methodology (e.g., Agile, Waterfall, Scrum)
     2. Sprint/Phase breakdown
