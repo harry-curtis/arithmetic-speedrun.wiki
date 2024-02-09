@@ -1,5 +1,3 @@
-# Project Overview
-
 ## Description
 
 The final product for the project is an educational mathematics game. The application should help people who want to perform faster mental arithmetic and should teach players different mental arithmetic tricks.
