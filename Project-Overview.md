@@ -1,8 +1,8 @@
-## Description
+# Description
 
 The final product for the project is an educational mathematics game. The application should help people who want to perform faster mental arithmetic and should teach players different mental arithmetic tricks.
 
-## Goals & Objectives
+# Goals & Objectives
 
 Create an educational mathematics game that is:
 
@@ -11,11 +11,11 @@ Create an educational mathematics game that is:
 * Effective in improving the player's speed at which they can perform mental arithmetic.
 * Visually appealing to use with a minimalist design, that does not pass the impression of being retro or clunky in most users.
 
-## Target Audience
+# Target Audience
 
 The game should be useable by people of all ages, but it is primarily for students of mathematics. On a secondary level, it will be useful to anyone who wants to perform mental arithmetic more quickly, such as professionals who work with arithmetic and competitive mental arithmeticians.
 
-## Key Features
+# Key Features
 
 The final product will include:
 
