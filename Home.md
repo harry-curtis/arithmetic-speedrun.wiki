@@ -8,10 +8,7 @@ Rebuilding Arithmetic Speedrun is a personal project. By the end, I intend to ha
 
 ## List of Contents
 
-1. Project Overview
-    1. Brief description
-    2. Goals and objectives
-    3. Target audience or market
+1. [Project Overview](/Rustic-Citrus/arithmetic-speedrun/wiki/Project-Overview)
 2. Requirements Analysis
     1. Gathering requirements
     2. Functional requirements
