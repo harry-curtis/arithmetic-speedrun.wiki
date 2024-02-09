@@ -11,10 +11,6 @@ Rebuilding Arithmetic Speedrun is a personal project. By the end, I intend to ha
 3. Design
 4. Development Methodology
 5. Technology Stack
-    1. Languages and frameworks
-    2. Database technologies
-    3. External libraries and tools
-    4. Justification for each choice
 6. Version Control
     1. Overview of version control system used (e.g., Git)
     2. Branching strategy
