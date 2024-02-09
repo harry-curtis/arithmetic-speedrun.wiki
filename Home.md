@@ -10,9 +10,6 @@ Rebuilding Arithmetic Speedrun is a personal project. By the end, I intend to ha
 
 1. [Project Overview](/Rustic-Citrus/arithmetic-speedrun/wiki/Project-Overview)
 2. Requirements Analysis
-    1. Gathering requirements
-    2. Functional requirements
-    3. Non-functional requirements
 3. Design
     1. System Architecture
         1. High-level architecture
