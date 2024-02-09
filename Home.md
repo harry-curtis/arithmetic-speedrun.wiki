@@ -15,9 +15,6 @@ Rebuilding Arithmetic Speedrun is a personal project. By the end, I intend to ha
 7. Coding Standards and Practices
 8. Testing
 9. Deployment
-    1. Deployment process and tools
-    2. Continuous Integration/Continuous Deployment (CI/CD) pipelines
-    3. Environment setup (production, staging, etc.)
 10. Security Measures
     1. Security practices and tools used
     2. Compliance with security standards
