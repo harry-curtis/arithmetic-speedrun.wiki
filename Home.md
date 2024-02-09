@@ -12,13 +12,7 @@ Rebuilding Arithmetic Speedrun is a personal project. By the end, I intend to ha
 4. Development Methodology
 5. Technology Stack
 6. Version Control
-    1. Overview of version control system used (e.g., Git)
-    2. Branching strategy
-    3. Code review process
 7. Coding Standards and Practices
-    1. Coding conventions (naming conventions, coding style)
-    2. Documentation standards
-    3. Testing practices
 8. Testing
     1. Testing strategy
     2. Types of testing conducted (unit, integration, system, user acceptance)
